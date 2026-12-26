@@ -82,12 +82,14 @@ a:hover { text-decoration: underline; }
 .section-lead { color: var(--text-2); font-size: .95rem; margin-bottom: 20px; }
 .block-label { font-size: .9rem; font-weight: 600; color: var(--text-2); margin-bottom: 18px; }
 
-/* スクロール出現: 24px下から、ゆったりしたイージングで */
-.scroll-fade { opacity: 0; transform: translateY(24px); transition: opacity .9s cubic-bezier(.22,1,.36,1), transform .9s cubic-bezier(.22,1,.36,1); }
-.scroll-fade.visible { opacity: 1; transform: none; }
+/* 英語表示の準備ができるまで本文を隠す */
+.lang-pending #root { visibility: hidden; }
+/* スクロール出現: 24px下から、ゆったりしたイージングで。JavaScriptが動かない環境では最初から表示する */
+.js .scroll-fade { opacity: 0; transform: translateY(24px); transition: opacity .9s cubic-bezier(.22,1,.36,1), transform .9s cubic-bezier(.22,1,.36,1); }
+.js .scroll-fade.visible { opacity: 1; transform: none; }
 /* 資格の各行は年グループの出現に合わせて順番にスライドイン */
-.scroll-fade .cert-row { opacity: 0; transform: translateY(16px); transition: opacity .8s cubic-bezier(.22,1,.36,1), transform .8s cubic-bezier(.22,1,.36,1); transition-delay: var(--row-delay, 0ms); }
-.scroll-fade.visible .cert-row { opacity: 1; transform: none; }
+.js .scroll-fade .cert-row { opacity: 0; transform: translateY(16px); transition: opacity .8s cubic-bezier(.22,1,.36,1), transform .8s cubic-bezier(.22,1,.36,1); transition-delay: var(--row-delay, 0ms); }
+.js .scroll-fade.visible .cert-row { opacity: 1; transform: none; }
 /* Heroは開いた瞬間に上から順にふわっと */
 @keyframes hero-in { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: none; } }
 .hero-photo, .hero-title, .hero-subtitle, .social-links, .hero-wave { animation: hero-in 1s cubic-bezier(.22,1,.36,1) both; }
@@ -97,7 +99,7 @@ a:hover { text-decoration: underline; }
 .hero-wave { animation-delay: .48s; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .scroll-fade, .scroll-fade .cert-row { opacity: 1; transform: none; transition: none; }
+  .js .scroll-fade, .js .scroll-fade .cert-row { opacity: 1; transform: none; transition: none; }
   .hero-photo, .hero-title, .hero-subtitle, .social-links, .hero-wave { animation: none; }
 }
 
@@ -138,6 +140,13 @@ a:hover { text-decoration: underline; }
 .pub-item .pub-meta { margin-bottom: 10px; }
 .pub-line { font-size: 1rem; line-height: 1.65; }
 .pub-badge-tag { color: var(--accent); font-weight: 600; }
+.pub-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+.pub-link {
+  display: inline-flex; align-items: center; gap: 8px; min-height: 40px;
+  padding: 0 16px; border-radius: 999px; border: 1px solid var(--border);
+  font-size: .88rem; font-weight: 500;
+}
+.pub-link:hover { border-color: var(--accent); text-decoration: none; }
 
 /* ── Career ── */
 .timeline-item {

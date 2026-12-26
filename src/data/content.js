@@ -55,7 +55,7 @@ export const content = {
           heading: '音声合成の研究',
           lead: '声の特徴から音声波形をつくる「ニューラルボコーダ」を研究。',
           points: [
-            '声の高さを制御しやすくする手法「VAE-SiFiGAN」を提案（EUSIPCO 2025、Best Student Paper Award Finalist）',
+            '声の高さを大きく変えても、従来より音質が落ちにくい手法「VAE-SiFiGAN」を提案（EUSIPCO 2025、Best Student Paper Award Finalist）',
             '大規模データでの学習や、雑音がある環境での性能を評価（EUSIPCO 2026）',
             '電気式人工喉頭の音声を模したコーパスの研究に参加（共著、日本音響学会 2024）',
           ],
@@ -69,7 +69,7 @@ export const content = {
         },
         {
           heading: 'クラウドとセキュリティ',
-          lead: 'AWSとAzureの認定資格を取得し、クラウド基盤の設計・構築の知識を持つ。情報処理安全確保支援士試験にも合格。',
+          lead: 'AWSとAzureの認定資格を取得し、クラウド基盤の設計・構築の知識を持つ。',
           points: [
             'クラウド：AWS（SAA）／Azure（AI-103）',
             'セキュリティ：情報処理安全確保支援士試験 合格',
@@ -102,6 +102,7 @@ export const content = {
       awardsLabel: '受賞',
       pubsLabel: '論文・発表',
       typeLabels: { all: 'すべて', paper: '論文', presentation: '発表' },
+      linkLabels: { paper: '論文', presentation: '詳細', demo: 'デモを聴く', code: 'コード', data: 'データ' },
       awards: [
         {
           title: 'EUSIPCO 2025 Best Student Paper Award Finalist',
@@ -122,6 +123,8 @@ export const content = {
           type: 'paper', tag: 'EUSIPCO 2025', date: '2025.09',
           badge: 'Best Student Paper Award Finalist',
           link: 'https://ieeexplore.ieee.org/document/11226579',
+          demo: 'https://zodiac-18.github.io/eusipco2025_demo/',
+          code: 'https://github.com/zodiac-18/VAE-SiFiGAN',
           selfName: 'K. Ogita',
         },
         {
@@ -131,6 +134,8 @@ export const content = {
           type: 'paper', tag: 'EUSIPCO 2026', date: '2026.09',
           badge: null,
           link: 'https://www.eurasip.org/Proceedings/Eusipco/Eusipco2026/pdfs/0000466.pdf',
+          demo: 'https://zodiac-18.github.io/eusipco2026_demo/',
+          code: 'https://github.com/zodiac-18/VAE-SiFiGAN',
           selfName: 'K. Ogita',
         },
         {
@@ -149,15 +154,18 @@ export const content = {
           type: 'presentation', tag: '電子情報通信学会 2026', date: '2026.03',
           badge: null,
           link: 'https://ken.ieice.org/ken/paper/20260303zctD/',
+          demo: 'https://zodiac-18.github.io/speasip2026_demo/',
           selfName: '荻田 健一',
         },
         {
           authors: '小林 和弘, 荻田 健一, 丹羽 希碩, Lester Violeta, Wen-Chin Huang, 戸田 智基',
-          title: '"模擬電気喉頭音声コーパス,"',
+          title: '"疑似電気喉頭音声コーパス,"',
           venue: '音講論, 2-Q-28, pp. 1221–1222, Sep. 2024.',
           type: 'presentation', tag: '音講論 2024', date: '2024.09',
           badge: null,
           link: 'https://jglobal.jst.go.jp/detail?JGLOBAL_ID=202402251774513735',
+          demo: 'https://unilight.github.io/Publication-Demos/publications/asj2024autumn-pesc/index.html',
+          data: 'https://github.com/k2kobayashi/PES-corpus',
           selfName: '荻田 健一',
         },
         {
@@ -166,7 +174,7 @@ export const content = {
           venue: '音講論, 1-R-30, pp. 1073–1074, Mar. 2025.',
           type: 'presentation', tag: '音講論 2025', date: '2025.03',
           badge: null,
-          link: 'https://jglobal.jst.go.jp/detail?JGLOBAL_ID=202402251774513735',
+          link: 'https://jglobal.jst.go.jp/detail?JGLOBAL_ID=202502273932352307',
           selfName: '荻田 健一',
         },
       ],
@@ -238,7 +246,7 @@ export const content = {
           heading: 'Speech Synthesis Research',
           lead: 'Research on neural vocoders — models that generate speech waveforms from acoustic features.',
           points: [
-            'Proposed VAE-SiFiGAN, a method that makes voice pitch easier to control (EUSIPCO 2025, Best Student Paper Award Finalist)',
+            'Proposed VAE-SiFiGAN, a method that better preserves sound quality when voice pitch is changed substantially (EUSIPCO 2025, Best Student Paper Award Finalist)',
             'Evaluated performance under large-scale training and in noisy conditions (EUSIPCO 2026)',
             'Co-authored research on a corpus simulating electrolarynx speech (Acoustical Society of Japan, 2024)',
           ],
@@ -252,7 +260,7 @@ export const content = {
         },
         {
           heading: 'Cloud & Security',
-          lead: "Certified in AWS and Azure, with knowledge of cloud infrastructure design and implementation. Also passed Japan's Information Security Specialist Examination.",
+          lead: "Certified in AWS and Azure, with knowledge of cloud infrastructure design and implementation.",
           points: [
             'Cloud: AWS (SAA) / Azure (AI-103)',
             'Security: Information Security Specialist Examination (Passed)',
@@ -285,6 +293,7 @@ export const content = {
       awardsLabel: 'Awards',
       pubsLabel: 'Papers & Presentations',
       typeLabels: { all: 'All', paper: 'Papers', presentation: 'Presentations' },
+      linkLabels: { paper: 'Paper', presentation: 'Details', demo: 'Listen to demo', code: 'Code', data: 'Data' },
       awards: [
         {
           title: 'EUSIPCO 2025 Best Student Paper Award Finalist',
@@ -305,6 +314,8 @@ export const content = {
           type: 'paper', tag: 'EUSIPCO 2025', date: '2025.09',
           badge: 'Best Student Paper Award Finalist',
           link: 'https://ieeexplore.ieee.org/document/11226579',
+          demo: 'https://zodiac-18.github.io/eusipco2025_demo/',
+          code: 'https://github.com/zodiac-18/VAE-SiFiGAN',
           selfName: 'K. Ogita',
         },
         {
@@ -314,6 +325,8 @@ export const content = {
           type: 'paper', tag: 'EUSIPCO 2026', date: '2026.09',
           badge: null,
           link: 'https://www.eurasip.org/Proceedings/Eusipco/Eusipco2026/pdfs/0000466.pdf',
+          demo: 'https://zodiac-18.github.io/eusipco2026_demo/',
+          code: 'https://github.com/zodiac-18/VAE-SiFiGAN',
           selfName: 'K. Ogita',
         },
         {
@@ -332,15 +345,18 @@ export const content = {
           type: 'presentation', tag: '電子情報通信学会 2026', date: '2026.03',
           badge: null,
           link: 'https://ken.ieice.org/ken/paper/20260303zctD/',
+          demo: 'https://zodiac-18.github.io/speasip2026_demo/',
           selfName: '荻田 健一',
         },
         {
           authors: '小林 和弘, 荻田 健一, 丹羽 希碩, Lester Violeta, Wen-Chin Huang, 戸田 智基',
-          title: '"模擬電気喉頭音声コーパス,"',
+          title: '"疑似電気喉頭音声コーパス,"',
           venue: '音講論, 2-Q-28, pp. 1221–1222, Sep. 2024.',
           type: 'presentation', tag: '音講論 2024', date: '2024.09',
           badge: null,
           link: 'https://jglobal.jst.go.jp/detail?JGLOBAL_ID=202402251774513735',
+          demo: 'https://unilight.github.io/Publication-Demos/publications/asj2024autumn-pesc/index.html',
+          data: 'https://github.com/k2kobayashi/PES-corpus',
           selfName: '荻田 健一',
         },
         {
@@ -349,7 +365,7 @@ export const content = {
           venue: '音講論, 1-R-30, pp. 1073–1074, Mar. 2025.',
           type: 'presentation', tag: '音講論 2025', date: '2025.03',
           badge: null,
-          link: 'https://jglobal.jst.go.jp/detail?JGLOBAL_ID=202402251774513735',
+          link: 'https://jglobal.jst.go.jp/detail?JGLOBAL_ID=202502273932352307',
           selfName: '荻田 健一',
         },
       ],

@@ -12,6 +12,14 @@ function highlightSelf(text, selfName) {
   ))}</>
 }
 
+// 論文・発表ごとのリンク。content.js の pubs に link / demo / code / data を書いた分だけボタンが出る。
+const LINKS = [
+  { key: 'link', icon: 'fas fa-file-lines' },
+  { key: 'demo', icon: 'fas fa-volume-high' },
+  { key: 'code', icon: 'fab fa-github' },
+  { key: 'data', icon: 'fas fa-database' },
+]
+
 // 論文(type:'paper')と発表(type:'presentation')をタグ＋フィルタで自然に分ける。
 // 新しい実績は content.js の pubs に1件足すだけで、新しい順に自動で並ぶ。
 export default function Works() {
@@ -62,8 +70,14 @@ export default function Works() {
                   <span className="pub-authors">{highlightSelf(pub.authors, pub.selfName)}, </span>
                   <span className="pub-title">{pub.title} </span>
                   <span className="pub-venue">{pub.venue}</span>
-                  {pub.link && <> <a className="text-link" href={pub.link} target="_blank" rel="noopener noreferrer">[Link]</a></>}
                 </p>
+                <div className="pub-links">
+                  {LINKS.filter(l => pub[l.key]).map(l => (
+                    <a key={l.key} className="pub-link" href={pub[l.key]} target="_blank" rel="noopener noreferrer">
+                      <i className={l.icon} aria-hidden="true" /> {t.linkLabels[l.key === 'link' ? pub.type : l.key]}
+                    </a>
+                  ))}
+                </div>
               </li>
             ))}
           </ul>

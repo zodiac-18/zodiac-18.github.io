@@ -5,10 +5,10 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "build": "vite build && vite build --ssr src/entry-server.jsx --outDir dist-ssr && node scripts/prerender.mjs",
     "lint": "eslint .",
     "preview": "vite preview",
-    "deploy": "vite build && aws s3 sync dist/ s3://ogita-portfolio-2026 --delete && aws cloudfront create-invalidation --distribution-id E254YC2JBUKGIA --paths '/*'"
+    "deploy": "npm run build && aws s3 sync dist/ s3://ogita-portfolio-2026 --delete && aws cloudfront create-invalidation --distribution-id E254YC2JBUKGIA --paths '/*'"
   },
   "dependencies": {
     "react": "^19.2.6",
