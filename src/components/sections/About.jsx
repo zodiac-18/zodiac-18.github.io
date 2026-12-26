@@ -10,7 +10,7 @@ export default function About() {
     <section id="about" className="section section-alt">
       <div className="container narrow">
         <ScrollReveal><h2 className="section-title">{t.title}</h2></ScrollReveal>
-        <ScrollReveal delay={60}>
+        <ScrollReveal delay={120}>
           <p className="about-intro">{t.intro}</p>
         </ScrollReveal>
       </div>

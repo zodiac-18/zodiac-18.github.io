@@ -12,7 +12,7 @@ export default function Contact() {
     <section id="contact" className="section">
       <div className="container narrow contact-inner">
         <ScrollReveal><h2 className="section-title">{t.title}</h2></ScrollReveal>
-        <ScrollReveal delay={80}>
+        <ScrollReveal delay={140}>
           <p className="contact-desc">{t.desc}</p>
           <p className="contact-email">{t.email}</p>
           <div className="contact-links">

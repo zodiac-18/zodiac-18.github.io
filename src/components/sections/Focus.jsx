@@ -15,7 +15,7 @@ export default function Focus() {
         <ScrollReveal><h2 className="section-title">{t.title}</h2></ScrollReveal>
         <div className="focus-grid">
           {t.items.map((item, i) => (
-            <ScrollReveal key={item.heading} delay={i * 60}>
+            <ScrollReveal key={item.heading} delay={i * 100}>
               <article className="focus-item">
                 <h3>{item.heading}</h3>
                 <p className="focus-lead">{item.lead}</p>

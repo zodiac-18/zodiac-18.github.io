@@ -13,7 +13,7 @@ export default function Career() {
         <ScrollReveal><h2 className="section-title">{t.title}</h2></ScrollReveal>
         <div className="timeline">
           {items.map((item, i) => (
-            <ScrollReveal key={i} delay={i * 60}>
+            <ScrollReveal key={i} delay={i * 100}>
               <div className="timeline-item">
                 <div className="timeline-date">{item.period}</div>
                 <div>

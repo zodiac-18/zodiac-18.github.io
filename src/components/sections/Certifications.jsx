@@ -39,14 +39,14 @@ export default function Certifications() {
             <p className="cert-count">{certs.length} {t.summaryLabel}</p>
           </div>
         </ScrollReveal>
-        <ScrollReveal delay={80}>
-          <div className="cert-years-list">
-            {groups.map(g => (
-              <div key={g.year} className="cert-year-group">
+        <div className="cert-years-list">
+            {groups.map((g, gi) => (
+              <ScrollReveal key={g.year} delay={gi * 90}>
+              <div className="cert-year-group">
                 <div className="cert-year-label" aria-hidden="true">{g.year}</div>
                 <ul className="cert-list">
-                  {g.items.map(c => (
-                    <li key={c.name} className="cert-row">
+                  {g.items.map((c, ci) => (
+                    <li key={c.name} className="cert-row" style={{ '--row-delay': `${ci * 70}ms` }}>
                       <div className="cert-main">
                         <h3>{c.name}</h3>
                         <p className="cert-meta">{c.issuer}{c.category && ` · ${c.category}`}</p>
@@ -59,15 +59,15 @@ export default function Certifications() {
                   ))}
                 </ul>
               </div>
+              </ScrollReveal>
             ))}
-          </div>
+        </div>
           {certs.length > VISIBLE_LIMIT && (
             <button className="expand-btn" onClick={() => setOpen(o => !o)} aria-expanded={open}>
               {open ? t.closeLabel : `${t.moreLabel}（${certs.length - VISIBLE_LIMIT}）`}
               <i className={`fas fa-chevron-${open ? 'up' : 'down'}`} aria-hidden="true" />
             </button>
           )}
-        </ScrollReveal>
       </div>
     </section>
   )
