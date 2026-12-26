@@ -21,6 +21,12 @@ export default function Career() {
                     {item.current && <span className="timeline-now">now</span>}
                   </h3>
                   <p className="timeline-subtitle">{item.role}</p>
+                  {item.desc && <p className="timeline-desc">{item.desc}</p>}
+                  {item.tags && (
+                    <ul className="timeline-tags" aria-label="Tags">
+                      {item.tags.map((tag) => <li key={tag}>#{tag}</li>)}
+                    </ul>
+                  )}
                 </div>
               </div>
             </ScrollReveal>
