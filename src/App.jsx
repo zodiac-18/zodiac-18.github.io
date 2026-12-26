@@ -2,10 +2,11 @@ import { ThemeProvider } from './context/ThemeContext'
 import { LangProvider } from './context/LangContext'
 import Navbar from './components/Navbar'
 import Hero from './components/sections/Hero'
-import About from './components/sections/About'
+import Works from './components/sections/Works'
 import Career from './components/sections/Career'
 import Skills from './components/sections/Skills'
-import Works from './components/sections/Works'
+import Certifications from './components/sections/Certifications'
+import About from './components/sections/About'
 import Contact from './components/sections/Contact'
 
 export default function App() {
@@ -13,12 +14,13 @@ export default function App() {
     <ThemeProvider>
       <LangProvider>
         <Navbar />
-        <main style={{ paddingTop: '4rem' }}>
+        <main>
           <Hero />
-          <About />
+          <Works />
           <Career />
           <Skills />
-          <Works />
+          <Certifications />
+          <About />
           <Contact />
         </main>
       </LangProvider>
