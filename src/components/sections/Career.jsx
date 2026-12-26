@@ -8,7 +8,7 @@ export default function Career() {
   const t = content[lang].career
   const items = [...t.items].reverse() // 新しい順（現職が先頭）
   return (
-    <section id="career" className="section section-alt">
+    <section id="career" className="section">
       <div className="container">
         <ScrollReveal><h2 className="section-title">{t.title}</h2></ScrollReveal>
         <div className="timeline">

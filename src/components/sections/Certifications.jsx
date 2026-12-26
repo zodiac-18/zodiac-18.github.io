@@ -17,7 +17,7 @@ const sortKey = c => Number(yearOf(c)) * 100 + (MONTHS[monthOf(c)] || Number(mon
 
 export default function Certifications() {
   const { lang } = useLang()
-  const t = content[lang].skills
+  const t = content[lang].certifications
   const [open, setOpen] = useState(false)
   const certs = [...t.certs].sort((a, b) => sortKey(b) - sortKey(a))
   const visible = open ? certs : certs.slice(0, VISIBLE_LIMIT)
@@ -35,8 +35,8 @@ export default function Certifications() {
       <div className="container">
         <ScrollReveal>
           <div className="cert-head">
-            <h2 className="section-title">{t.certTitle}</h2>
-            <p className="cert-count">{certs.length} {t.certSummaryLabel}</p>
+            <h2 className="section-title">{t.title}</h2>
+            <p className="cert-count">{certs.length} {t.summaryLabel}</p>
           </div>
         </ScrollReveal>
         <ScrollReveal delay={80}>
@@ -63,7 +63,7 @@ export default function Certifications() {
           </div>
           {certs.length > VISIBLE_LIMIT && (
             <button className="expand-btn" onClick={() => setOpen(o => !o)} aria-expanded={open}>
-              {open ? t.certCloseLabel : `${t.certMoreLabel}（${certs.length - VISIBLE_LIMIT}）`}
+              {open ? t.closeLabel : `${t.moreLabel}（${certs.length - VISIBLE_LIMIT}）`}
               <i className={`fas fa-chevron-${open ? 'up' : 'down'}`} aria-hidden="true" />
             </button>
           )}

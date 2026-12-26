@@ -1,28 +1,14 @@
 export const content = {
   ja: {
-    nav: ['Works', 'Career', 'Skills', 'Certifications', 'About', 'Contact'],
+    nav: ['About', 'Focus', 'Works', 'Career', 'Certifications', 'Contact'],
     hero: {
       subtitle: 'System Engineer / Data Scientist',
       scrollHint: 'スクロールして見る',
-      pubsLabel: '論文・発表',
-      typeLabels: { all: 'すべて', paper: '論文', presentation: '発表' },
-      featuredLabel: '代表論文',
-      certsLabel: '資格',
     },
     about: {
       title: 'About',
       currentRole: '現職：NTTデータ データサイエンティスト',
-      intro: '学生時代は音声合成と深層学習の研究に取り組みました。2026年より株式会社NTTデータにて、システムエンジニア/データサイエンティストとして働いています。',
-      items: [        { label: '出身', value: '静岡県沼津市' },
-        { label: 'AtCoder', value: '茶色', link: 'https://atcoder.jp/users/lunz_0d' },
-      ],
-      hobbiesLabel: '趣味',
-      hobbies: [
-        { label: '旅行' },
-        { label: 'ラーメン巡り' },
-        { label: '音楽' },
-        { label: '水泳' },
-      ],
+      intro: '静岡県沼津市出身。名古屋大学大学院で音声合成（ニューラルボコーダ）の研究に取り組みました。2026年よりNTTデータにて、生成AIをはじめとするAI技術で業務のあり方を変える仕事に携わっています。旅行とラーメン巡り、水泳が趣味です。',
     },
     career: {
       title: 'Career',
@@ -54,24 +40,42 @@ export const content = {
         },
       ],
     },
-    skills: {
-      title: 'Skills',
-      langLabel: 'プログラミング言語',
-      researchLabel: '専門性',
-      certLabel: '資格・認定',
-      certTitle: 'Certifications',
-      certFeaturedLabel: '代表資格',
-      certAllLabel: 'すべて見る',
-      certCloseLabel: '閉じる',
-      certSummaryLabel: '件の資格・認定',
-      certMoreLabel: '残りを見る',
-      langs: [
-        { name: 'Python', icon: 'fab fa-python', level: 80, note: '中級〜上級' },
-        { name: 'Java', icon: 'fab fa-java', level: 30, note: '初級' },
-        { name: 'C / C++', icon: 'fas fa-code', level: 30, note: '初級' },
-        { name: 'R', icon: 'fas fa-chart-line', level: 25, note: '初級' },
+    focus: {
+      title: 'Focus',
+      langLine: '主な使用言語：Python',
+      items: [
+        {
+          heading: '音声合成の研究',
+          lead: '声の特徴から音声波形をつくる「ニューラルボコーダ」を研究。',
+          points: [
+            '声の高さを制御しやすくする手法「VAE-SiFiGAN」を提案（EUSIPCO 2025、Best Student Paper Award Finalist）',
+            '大規模データでの学習や、雑音がある環境での性能を評価（EUSIPCO 2026）',
+            '電気式人工喉頭の音声を模したコーパスの研究に参加（共著、日本音響学会 2024）',
+          ],
+          linkId: 'works', linkLabel: 'Worksへ',
+        },
+        {
+          heading: 'AIによる業務改革',
+          lead: 'NTTデータにて、生成AI・AIエージェント・コンピュータビジョン・マルチモーダルAIなどを活用し、業務のあり方を変える取り組みに携わっています。',
+          points: [],
+          linkId: 'career', linkLabel: 'Careerへ',
+        },
+        {
+          heading: 'クラウドとセキュリティ',
+          lead: 'AWSとAzureの認定資格を取得し、クラウド基盤の設計・構築の知識を持つ。情報処理安全確保支援士試験にも合格。',
+          points: [
+            'クラウド：AWS（SAA）／Azure（AI-103）',
+            'セキュリティ：情報処理安全確保支援士試験 合格',
+          ],
+          linkId: 'certifications', linkLabel: 'Certificationsへ',
+        },
       ],
-      research: ['音声合成', '深層学習', '信号処理', '機械学習'],
+    },
+    certifications: {
+      title: 'Certifications',
+      summaryLabel: '件の資格・認定',
+      moreLabel: '残りを見る',
+      closeLabel: '閉じる',
       certs: [
         { name: '基本情報技術者試験', category: 'IT基礎', date: '2021.11', issuer: 'IPA' },
         { name: '応用情報技術者試験', category: 'IT応用', date: '2022.12', issuer: 'IPA' },
@@ -82,6 +86,7 @@ export const content = {
         { name: 'AWS Certified AI Practitioner (AIF-C01)', category: 'AI', date: '2026.08', issuer: 'AWS' },
         { name: 'AWS Certified AI Business Strategist (AIB-C01)', category: 'AI戦略', date: '2026.12', issuer: 'AWS' },
         { name: 'Microsoft Certified: Azure AI Apps and Agents Developer Associate (AI-103)', category: 'AI開発', date: '2026.12', issuer: 'Microsoft', featured: true },
+        { name: 'Microsoft Certified: Azure AI Fundamentals (AI-901)', category: 'AI基礎', date: '2026.11', issuer: 'Microsoft' },
         { name: 'TOEIC L&R', category: '語学', date: '2022.03', score: '920点', issuer: 'ETS' },
       ],
     },
@@ -90,7 +95,6 @@ export const content = {
       awardsLabel: '受賞',
       pubsLabel: '論文・発表',
       typeLabels: { all: 'すべて', paper: '論文', presentation: '発表' },
-      featuredLabel: '代表論文',
       awards: [
         {
           title: 'EUSIPCO 2025 Best Student Paper Award Finalist',
@@ -108,7 +112,7 @@ export const content = {
           authors: 'K. Ogita, R. Yoneyama, W.-C. Huang, T. Toda',
           title: '"VAE-SiFiGAN: source-filter HiFi-GAN based on variational autoencoder representations with enhanced pitch controllability,"',
           venue: 'Proc. EUSIPCO, pp. 531–535, Palermo, Italy, Sep. 2025.',
-          type: 'paper', tag: 'EUSIPCO 2025', date: '2025.09', featured: true,
+          type: 'paper', tag: 'EUSIPCO 2025', date: '2025.09',
           badge: 'Best Student Paper Award Finalist',
           link: 'https://ieeexplore.ieee.org/document/11226579',
           selfName: 'K. Ogita',
@@ -167,33 +171,20 @@ export const content = {
       links: [
         { label: 'GitHub', url: 'https://github.com/zodiac-18', icon: 'github' },
         { label: 'LinkedIn', url: 'https://www.linkedin.com/in/kenichi-ogita-336ab2274/', icon: 'linkedin' },
-        { label: 'AtCoder', url: 'https://atcoder.jp/users/lunz_0d', icon: 'atcoder' },
       ],
     },
   },
 
   en: {
-    nav: ['Works', 'Career', 'Skills', 'Certifications', 'About', 'Contact'],
+    nav: ['About', 'Focus', 'Works', 'Career', 'Certifications', 'Contact'],
     hero: {
       subtitle: 'System Engineer / Data Scientist',
       scrollHint: 'Scroll to explore',
-      pubsLabel: 'Papers & Talks',
-      certsLabel: 'Certifications',
     },
     about: {
       title: 'About',
       currentRole: 'Currently: System Engineer / Data Scientist at NTT DATA',
-      intro: 'I studied speech synthesis and deep learning at Nagoya University. Since 2026, working as a System Engineer / Data Scientist at NTT DATA.',
-      items: [        { label: 'Hometown', value: 'Numazu, Shizuoka' },
-        { label: 'AtCoder', value: 'Brown', link: 'https://atcoder.jp/users/lunz_0d' },
-      ],
-      hobbiesLabel: 'Hobbies',
-      hobbies: [
-        { label: 'Travel' },
-        { label: 'Ramen Tour' },
-        { label: 'Music' },
-        { label: 'Swimming' },
-      ],
+      intro: 'From Numazu, Shizuoka. I researched speech synthesis (neural vocoders) at Nagoya University Graduate School. Since 2026, I have been at NTT DATA, working on transforming how businesses operate with AI technologies, including generative AI. In my free time, I enjoy traveling, exploring ramen shops, and swimming.',
     },
     career: {
       title: 'Career',
@@ -225,24 +216,42 @@ export const content = {
         },
       ],
     },
-    skills: {
-      title: 'Skills',
-      langLabel: 'Programming',
-      researchLabel: 'Expertise',
-      certLabel: 'Certifications',
-      certTitle: 'Certifications',
-      certFeaturedLabel: 'Featured',
-      certAllLabel: 'View all',
-      certCloseLabel: 'Close',
-      certSummaryLabel: 'certifications',
-      certMoreLabel: 'Show the rest',
-      langs: [
-        { name: 'Python', icon: 'fab fa-python', level: 80, note: 'Intermediate–Advanced' },
-        { name: 'Java', icon: 'fab fa-java', level: 30, note: 'Beginner' },
-        { name: 'C / C++', icon: 'fas fa-code', level: 30, note: 'Beginner' },
-        { name: 'R', icon: 'fas fa-chart-line', level: 25, note: 'Beginner' },
+    focus: {
+      title: 'Focus',
+      langLine: 'Primary language: Python',
+      items: [
+        {
+          heading: 'Speech Synthesis Research',
+          lead: 'Research on neural vocoders — models that generate speech waveforms from acoustic features.',
+          points: [
+            'Proposed VAE-SiFiGAN, a method that makes voice pitch easier to control (EUSIPCO 2025, Best Student Paper Award Finalist)',
+            'Evaluated performance under large-scale training and in noisy conditions (EUSIPCO 2026)',
+            'Co-authored research on a corpus simulating electrolarynx speech (Acoustical Society of Japan, 2024)',
+          ],
+          linkId: 'works', linkLabel: 'View Works',
+        },
+        {
+          heading: 'AI-Driven Business Transformation',
+          lead: 'At NTT DATA, working on transforming how business gets done through generative AI, AI agents, computer vision, multimodal AI, and more.',
+          points: [],
+          linkId: 'career', linkLabel: 'View Career',
+        },
+        {
+          heading: 'Cloud & Security',
+          lead: "Certified in AWS and Azure, with knowledge of cloud infrastructure design and implementation. Also passed Japan's Information Security Specialist Examination.",
+          points: [
+            'Cloud: AWS (SAA) / Azure (AI-103)',
+            'Security: Information Security Specialist Examination (Passed)',
+          ],
+          linkId: 'certifications', linkLabel: 'View Certifications',
+        },
       ],
-      research: ['Speech Synthesis', 'Deep Learning', 'Signal Processing', 'Machine Learning'],
+    },
+    certifications: {
+      title: 'Certifications',
+      summaryLabel: 'certifications',
+      moreLabel: 'Show the rest',
+      closeLabel: 'Close',
       certs: [
         { name: 'Fundamental Information Technology Engineer', category: 'IT Fundamentals', date: 'Nov 2021', issuer: 'IPA' },
         { name: 'Applied Information Technology Engineer', category: 'Applied IT', date: 'Dec 2022', issuer: 'IPA' },
@@ -253,6 +262,7 @@ export const content = {
         { name: 'AWS Certified AI Practitioner (AIF-C01)', category: 'AI', date: 'Aug 2026', issuer: 'AWS' },
         { name: 'AWS Certified AI Business Strategist (AIB-C01)', category: 'AI Strategy', date: 'Dec 2026', issuer: 'AWS' },
         { name: 'Microsoft Certified: Azure AI Apps and Agents Developer Associate (AI-103)', category: 'AI Development', date: 'Dec 2026', issuer: 'Microsoft', featured: true },
+        { name: 'Microsoft Certified: Azure AI Fundamentals (AI-901)', category: 'AI Fundamentals', date: 'Nov 2026', issuer: 'Microsoft' },
         { name: 'TOEIC L&R', category: 'Language', date: 'Mar 2022', score: '920', issuer: 'ETS' },
       ],
     },
@@ -261,7 +271,6 @@ export const content = {
       awardsLabel: 'Awards',
       pubsLabel: 'Papers & Presentations',
       typeLabels: { all: 'All', paper: 'Papers', presentation: 'Presentations' },
-      featuredLabel: 'Featured Paper',
       awards: [
         {
           title: 'EUSIPCO 2025 Best Student Paper Award Finalist',
@@ -279,7 +288,7 @@ export const content = {
           authors: 'K. Ogita, R. Yoneyama, W.-C. Huang, T. Toda',
           title: '"VAE-SiFiGAN: source-filter HiFi-GAN based on variational autoencoder representations with enhanced pitch controllability,"',
           venue: 'Proc. EUSIPCO, pp. 531–535, Palermo, Italy, Sep. 2025.',
-          type: 'paper', tag: 'EUSIPCO 2025', date: '2025.09', featured: true,
+          type: 'paper', tag: 'EUSIPCO 2025', date: '2025.09',
           badge: 'Best Student Paper Award Finalist',
           link: 'https://ieeexplore.ieee.org/document/11226579',
           selfName: 'K. Ogita',
@@ -338,7 +347,6 @@ export const content = {
       links: [
         { label: 'GitHub', url: 'https://github.com/zodiac-18', icon: 'github' },
         { label: 'LinkedIn', url: 'https://www.linkedin.com/in/kenichi-ogita-336ab2274/', icon: 'linkedin' },
-        { label: 'AtCoder', url: 'https://atcoder.jp/users/lunz_0d', icon: 'atcoder' },
       ],
     },
   },

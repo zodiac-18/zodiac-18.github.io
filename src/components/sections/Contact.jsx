@@ -3,13 +3,13 @@ import { content } from '../../data/content'
 import ScrollReveal from '../ScrollReveal'
 import './Contact.css'
 
-const ICON_CLASS = { github: 'fab fa-github', linkedin: 'fab fa-linkedin', atcoder: 'fas fa-code' }
+const ICON_CLASS = { github: 'fab fa-github', linkedin: 'fab fa-linkedin' }
 
 export default function Contact() {
   const { lang } = useLang()
   const t = content[lang].contact
   return (
-    <section id="contact" className="section section-alt">
+    <section id="contact" className="section">
       <div className="container narrow contact-inner">
         <ScrollReveal><h2 className="section-title">{t.title}</h2></ScrollReveal>
         <ScrollReveal delay={80}>

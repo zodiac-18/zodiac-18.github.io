@@ -18,13 +18,12 @@ export default function Works() {
   const { lang } = useLang()
   const t = content[lang].works
   const [filter, setFilter] = useState('all')
-  const pubs = [...t.pubs].sort((a, b) => b.date.localeCompare(a.date))
-  const featured = pubs.find(p => p.featured)
-  const rest = pubs.filter(p => p !== featured && (filter === 'all' || p.type === filter))
-  const showFeatured = filter === 'all' || featured?.type === filter
+  const pubs = [...t.pubs]
+    .sort((a, b) => b.date.localeCompare(a.date))
+    .filter(p => filter === 'all' || p.type === filter)
 
   return (
-    <section id="works" className="section">
+    <section id="works" className="section section-alt">
       <div className="container">
         <ScrollReveal><h2 className="section-title">{t.title}</h2></ScrollReveal>
 
@@ -50,35 +49,19 @@ export default function Works() {
           </div>
         </ScrollReveal>
 
-        {showFeatured && featured && (
-          <ScrollReveal delay={100}>
-            <article className="featured-pub">
-              <p className="pub-meta">
-                <span className="type-tag">{t.typeLabels[featured.type]}</span>
-                <span className="venue-tag">{featured.tag}</span>
-                <span>{t.featuredLabel}</span>
-              </p>
-              <h3 className="featured-pub-title">{featured.title.replace(/^"|",?$/g, '')}</h3>
-              <p className="pub-authors">{highlightSelf(featured.authors, featured.selfName)}</p>
-              <p className="pub-venue">{featured.venue}</p>
-              {featured.badge && <p className="pub-badge">{featured.badge}</p>}
-              {featured.link && <a className="text-link" href={featured.link} target="_blank" rel="noopener noreferrer">Link <i className="fas fa-arrow-up-right-from-square" aria-hidden="true" /></a>}            </article>
-          </ScrollReveal>
-        )}
-
         <ScrollReveal delay={120}>
           <ul className="pub-list">
-            {rest.map((pub, i) => (
+            {pubs.map((pub, i) => (
               <li key={i} className="pub-item">
                 <p className="pub-meta">
                   <span className="type-tag">{t.typeLabels[pub.type]}</span>
                   <span className="venue-tag">{pub.tag}</span>
+                  {pub.badge && <span className="pub-badge-tag"><i className="fas fa-trophy" aria-hidden="true" /> {pub.badge}</span>}
                 </p>
                 <p className="pub-line">
                   <span className="pub-authors">{highlightSelf(pub.authors, pub.selfName)}, </span>
                   <span className="pub-title">{pub.title} </span>
                   <span className="pub-venue">{pub.venue}</span>
-                  {pub.badge && <span className="pub-badge-inline">{pub.badge}</span>}
                   {pub.link && <> <a className="text-link" href={pub.link} target="_blank" rel="noopener noreferrer">[Link]</a></>}
                 </p>
               </li>

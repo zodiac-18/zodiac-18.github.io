@@ -10,7 +10,7 @@ export default function Navbar() {
   const [scrolled, setScrolled] = useState(false)
   const [menuOpen, setMenuOpen] = useState(false)
   const t = content[lang]
-  const sections = ['works', 'career', 'skills', 'certifications', 'about', 'contact']
+  const sections = ['about', 'focus', 'works', 'career', 'certifications', 'contact']
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 20)
