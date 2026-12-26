@@ -17,7 +17,7 @@ export const content = {
           period: '2020.04 — 2024.03',
           place: '名古屋大学',
           role: '情報学部 コンピュータ科学科',
-          tags: ['コンピュータサイエンス', '信号処理'],
+          tags: ['コンピュータサイエンス', '深層学習', 'AI', '機械学習'],
           type: 'edu',
         },
         {
@@ -200,7 +200,7 @@ export const content = {
           period: 'Apr 2020 — Mar 2024',
           place: 'Nagoya University',
           role: 'B.S. in Computer Science, Faculty of Informatics',
-          tags: ['Computer Science', 'Signal Processing'],
+          tags: ['Computer Science', 'Deep Learning', 'AI', 'Machine Learning'],
           type: 'edu',
         },
         {
